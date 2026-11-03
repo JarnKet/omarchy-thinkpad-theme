@@ -1,37 +1,38 @@
-# Thinkpad: Vantablack's pure black and white, plus the one red dot.
-# Every surface is black and every color is a shade of gray, except
-# TrackPoint red, which marks focus and errors only.
+# Thinkpad: a black desktop in white and gray, plus the one red dot, which marks
+# focus and errors. The rest of the color is for reading code and terminal
+# output: the slots below hold Vercel's syntax hues, and everything drawn around
+# them (shell.toml, btop.theme) stays black, white and gray.
 mode = "dark"
 
 accent = "#8d8d8d"
-selection = "#1a1a1a"
-muted = "#7a7a7a"
+selection = "#2a2a2a"
+muted = "#8f8f8f"
 
 background = "#000000"
 dark_background = "#090909"
 darker_background = "#070707"
 lighter_background = "#1a1a1a"
 
-foreground = "#ffffff"
+foreground = "#ededed"
 dark_foreground = "#505050"
 light_foreground = "#ececec"
 bright_foreground = "#ffffff"
 
 red = "#E3241A"
-yellow = "#cecece"
-orange = "#b9b9b9"
-green = "#b6b6b6"
-cyan = "#b0b0b0"
-blue = "#8d8d8d"
-magenta = "#9b9b9b"
+yellow = "#f99902"
+orange = "#f99902"
+green = "#58c760"
+cyan = "#14cbb7"
+blue = "#62a6ff"
+magenta = "#b675f1"
 brown = "#5c5c5c"
 
 bright_red = "#FF5A4F"
-bright_yellow = "#cecece"
-bright_green = "#b6b6b6"
-bright_cyan = "#b0b0b0"
-bright_blue = "#8d8d8d"
-bright_magenta = "#9b9b9b"
+bright_yellow = "#ffb84d"
+bright_green = "#7bd682"
+bright_cyan = "#4fdcca"
+bright_blue = "#8cbeff"
+bright_magenta = "#f05b8d"
 
 hyprland_active_border = "#E3241A"
 hyprland_inactive_border = "rgba(262626ff)"

@@ -1,8 +1,8 @@
 # Thinkpad — an Omarchy theme
 
-Vantablack, ThinkPad edition. Pure black surfaces, crisp white key legends,
-every color a shade of gray, and a single TrackPoint-red accent used only where
-attention matters.
+A black desktop in white and gray, with a single TrackPoint-red accent used only
+where attention matters, and real color in code and terminals so you can read
+them.
 
 ![Thinkpad theme preview](preview.png)
 
@@ -29,30 +29,49 @@ Undo with `omarchy plymouth reset`.
 
 ## Palette
 
-| Role              | Hex       | Inspiration                     |
-|-------------------|-----------|---------------------------------|
-| background        | `#000000` | Vantablack                      |
-| foreground        | `#FFFFFF` | Key legends                     |
-| selection         | `#1A1A1A` | Keyboard deck                   |
-| accent            | `#8D8D8D` | Graphite                        |
-| muted             | `#7A7A7A` | Comments, hints                 |
-| ANSI colors       | `#5C5C5C`–`#CECECE` | Grays, as in Vantablack |
-| red               | `#E3241A` | TrackPoint / logo dot red       |
-| bright red        | `#FF5A4F` | Error text                      |
+| Role              | Hex       | Inspiration                  |
+|-------------------|-----------|------------------------------|
+| background        | `#000000` | Vantablack                   |
+| foreground        | `#EDEDED` | Key legends, softened        |
+| selection         | `#2A2A2A` | Keyboard deck                |
+| accent            | `#8D8D8D` | Graphite                     |
+| muted             | `#8F8F8F` | Comments, hints              |
+| red               | `#E3241A` | TrackPoint / logo dot red    |
+| bright red        | `#FF5A4F` | Error text                   |
+| green             | `#58C760` | Strings                      |
+| blue              | `#62A6FF` | Types, constants             |
+| magenta           | `#B675F1` | Functions                    |
+| bright magenta    | `#F05B8D` | Keywords                     |
+| yellow, orange    | `#F99902` | Warnings, changed lines      |
+| cyan              | `#14CBB7` | Terminal cyan                |
 
-Red passes WCAG 4.5:1 against the black background.
+Every text color here is at least 4.5:1 against the black background. The syntax
+hues follow the community [Vercel theme](https://github.com/gantoreno/vscode-vercel)
+for VS Code.
+
+## Where the color goes
+
+Only into what you read: code and terminal output. In VS Code, keywords are pink,
+functions purple, types and constants blue, strings green, and most identifiers
+stay near-white. Neovim, Helix and the terminals use the same hues from
+`colors.toml`, with Omarchy's own mapping of them to code.
+
+Everything around that stays black, white and gray: the bar, popups, menus,
+notifications, btop boxes and the wallpapers.
 
 ## Where the red goes
 
 The active window border, the selected launcher and menu row, the lock screen
 while typing, notification countdowns, bar modules calling for attention, btop
-at peak load, and errors (including terminal red). Everything else, popups,
-notifications, menus, and btop boxes included, stays black, white, and gray.
+at peak load, and errors (including terminal red).
 
 ## Files
 
 - `colors.toml`: the palette. Omarchy generates Hyprland borders, terminals,
-  Neovim (aether.nvim), VS Code, Chromium, Helix, gum, etc. from it.
+  Neovim (aether.nvim), Chromium, Helix, gum, etc. from it.
+- `vscode-theme.json`: VS Code, rendered by `tools/make-vscode-theme.py` from
+  Omarchy's template and `colors.toml`, with the Vercel-style roles above.
+  Run it again after changing the palette.
 - `shell.toml`: bar, popups, menus, notifications, and lock screen.
   Keep it in sync with `colors.toml`.
 - `btop.theme`: a monochrome btop on black.
