@@ -1,0 +1,95 @@
+# Thinkpad Light btop theme: white chrome, black data, red only at peak load.
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#FFFFFF"
+
+# Main text color
+theme[main_fg]="#000000"
+
+# Title color for boxes
+theme[title]="#000000"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#E3241A"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#EBEBEB"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#000000"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#737373"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#262626"
+
+# Background color of the percentage meters
+theme[meter_bg]="#EBEBEB"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#262626"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#D4D4D4"
+theme[mem_box]="#D4D4D4"
+theme[net_box]="#D4D4D4"
+theme[proc_box]="#D4D4D4"
+
+# Box divider line and small boxes line color
+theme[div_line]="#D4D4D4"
+
+# Temperature graph color (Green -> Amber -> Red)
+theme[temp_start]="#A8A8A8"
+theme[temp_mid]="#5C5C5C"
+theme[temp_end]="#E3241A"
+
+# CPU graph colors (Light gray -> Black -> TrackPoint red)
+theme[cpu_start]="#A8A8A8"
+theme[cpu_mid]="#262626"
+theme[cpu_end]="#E3241A"
+
+# Mem/Disk free meter
+theme[free_start]="#A8A8A8"
+theme[free_mid]="#6F6F6F"
+theme[free_end]="#262626"
+
+# Mem/Disk cached meter
+theme[cached_start]="#D4D4D4"
+theme[cached_mid]="#6F6F6F"
+theme[cached_end]="#262626"
+
+# Mem/Disk available meter
+theme[available_start]="#A8A8A8"
+theme[available_mid]="#6F6F6F"
+theme[available_end]="#262626"
+
+# Mem/Disk used meter
+theme[used_start]="#6F6F6F"
+theme[used_mid]="#262626"
+theme[used_end]="#000000"
+
+# Download graph colors
+theme[download_start]="#D4D4D4"
+theme[download_mid]="#6F6F6F"
+theme[download_end]="#262626"
+
+# Upload graph colors
+theme[upload_start]="#A8A8A8"
+theme[upload_mid]="#262626"
+theme[upload_end]="#000000"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#A8A8A8"
+theme[process_mid]="#262626"
+theme[process_end]="#E3241A"
+
+# Graph gradient colors (spectrum shades from background to foreground)
+theme[gradient_color_0]="#FFFFFF"
+theme[gradient_color_1]="#F5F5F5"
+theme[gradient_color_2]="#EBEBEB"
+theme[gradient_color_3]="#737373"
+theme[gradient_color_4]="#6F6F6F"
+theme[gradient_color_5]="#000000"
+theme[gradient_color_6]="#262626"
+theme[gradient_color_7]="#000000"

@@ -1,0 +1,42 @@
+# Thinkpad Light: the same ThinkPad as ../colors.toml in print. Black ink on
+# white paper in grays, plus the one red dot, which marks focus and errors.
+# Code keeps color: the slots below hold Vercel's syntax hues as they print on
+# white, and everything drawn around them (shell.toml, btop.theme) stays black,
+# white and gray. Switch between the two with theme-mode-toggle.
+mode = "light"
+
+accent = "#6f6f6f"
+selection = "#d6d6d6"
+muted = "#737373"
+
+background = "#ffffff"
+dark_background = "#f5f5f5"
+darker_background = "#ebebeb"
+lighter_background = "#e0e0e0"
+
+foreground = "#171717"
+dark_foreground = "#8a8a8a"
+light_foreground = "#262626"
+bright_foreground = "#000000"
+
+red = "#E3241A"
+yellow = "#a35200"
+orange = "#a35200"
+green = "#107d32"
+cyan = "#067a6e"
+blue = "#0068d6"
+magenta = "#7820bc"
+brown = "#8f8f8f"
+
+bright_red = "#b8170f"
+bright_yellow = "#8a4500"
+bright_green = "#0b6528"
+bright_cyan = "#05675d"
+bright_blue = "#0057b3"
+bright_magenta = "#c41562"
+
+# Omarchy 4.6+ boot splash and login screen: white, the logo in the red dot.
+splash_accent = "#E3241A"
+
+hyprland_active_border = "#E3241A"
+hyprland_inactive_border = "rgba(d4d4d4ff)"

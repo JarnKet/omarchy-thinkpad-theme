@@ -1,0 +1,137 @@
+# Thinkpad Light shell surfaces. The dark theme's shell.toml in print: every
+# surface is white paper, text is black, red is reserved for focus, selection
+# and errors, and every other border is a light gray.
+
+[bar]
+background       = "#FFFFFF"
+background-alpha = 1.0
+text             = "#000000"
+# Modules calling attention to themselves (recording, voxtype, alerts, updates)
+active           = "#E3241A"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "#E3241A"
+active-border-foreground = "#000000"
+
+[controls]
+normal-color        = "#000000"
+normal-fill-alpha   = 0.04
+normal-border       = "#000000"
+normal-border-width = 1
+normal-border-alpha = 0.4
+
+hover-cursor-color        = "#000000"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#000000"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.25
+
+focus-color        = "#000000"
+focus-fill-alpha   = 0.08
+focus-border       = "#000000"
+focus-border-width = 1
+focus-border-alpha = 0.25
+
+selected-color        = "#000000"
+selected-fill-alpha   = 0.18
+selected-border       = "#000000"
+selected-border-width = 0
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#FFFFFF"
+background-alpha = 1.0
+text             = "#000000"
+border           = "#D4D4D4"
+border-alpha     = 1.0
+border-width     = 1
+
+[tooltip]
+background       = "#FFFFFF"
+background-alpha = 0.97
+text             = "#000000"
+border           = "#D4D4D4"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#FFFFFF"
+background-alpha = 1.0
+text             = "#000000"
+border           = "#D4D4D4"
+border-alpha     = 1.0
+countdown        = "#E3241A"
+
+[launcher]
+background                = "#FFFFFF"
+background-alpha          = 0.95
+text                      = "#000000"
+border                    = "#D4D4D4"
+border-alpha              = 1.0
+scrim                     = "#000000"
+scrim-alpha               = 0.2
+selected-background       = "#000000"
+selected-background-alpha = 0.08
+selected-text             = "#E3241A"
+selected-border           = "#000000"
+selected-border-alpha     = 0.25
+
+[menu]
+background                = "#FFFFFF"
+background-alpha          = 1.0
+text                      = "#000000"
+border                    = "#D4D4D4"
+border-alpha              = 1.0
+scrim                     = "#000000"
+scrim-alpha               = 0.2
+selected-background       = "#000000"
+selected-background-alpha = 0.08
+selected-text             = "#E3241A"
+selected-border           = "#000000"
+selected-border-alpha     = 0.25
+
+[polkit]
+background       = "#FFFFFF"
+background-alpha = 1.0
+text             = "#000000"
+text-error       = "#B8170F"
+border           = "#D4D4D4"
+border-error     = "#E3241A"
+border-alpha     = 1.0
+scrim            = "#000000"
+scrim-alpha      = 0.2
+accent           = "#E3241A"
+
+[lock]
+background       = "#FFFFFF"
+background-alpha = 0.8
+text             = "#000000"
+placeholder      = "#737373"
+text-error       = "#B8170F"
+border           = "#D4D4D4"
+border-active    = "#E3241A"
+border-error     = "#E3241A"
+border-alpha     = 1.0
+selection        = "#E3241A"
+selection-alpha  = 0.45
+
+[image-picker]
+scrim                   = "#000000"
+scrim-alpha             = 0.2
+text                    = "#000000"
+selected-border         = "#E3241A"
+selected-border-alpha   = 1.0
+unselected-border       = "#000000"
+unselected-border-alpha = 0.28

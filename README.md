@@ -14,6 +14,21 @@ omarchy theme install https://github.com/JarnKet/omarchy-thinkpad-theme
 
 Cycle its wallpapers with `omarchy theme bg next`.
 
+### Light edition
+
+`light/` holds Thinkpad Light, the same theme in print: black ink on white
+paper, the one red dot, and the same wallpapers printed black on white. An
+Omarchy theme has one mode, so the light edition is a second theme beside this
+one. Link it in, then switch between the two with the theme menu or a toggle
+of your own:
+
+```bash
+ln -s ~/.config/omarchy/themes/thinkpad/light ~/.config/omarchy/themes/thinkpad-light
+omarchy theme set thinkpad-light
+```
+
+![Thinkpad Light preview](light/preview.png)
+
 ### Boot and login screens
 
 Omarchy 4.6 and later draw the disk-unlock and login screens themselves
@@ -104,7 +119,14 @@ at peak load, and errors (including terminal red).
   13. **source**: a wall of source code, the TrackPoint driver
 - `tools/make-ascii-wallpaper.py`: draws them into `backgrounds/`
   (`make-ascii-wallpaper.py all`, or name the ones to redo).
+  `--light` prints them black on white into `light/backgrounds/`.
   `--boot-logo` draws `unlock.png`.
+- `light/`: Thinkpad Light, a theme of its own with the same files:
+  `colors.toml` (Vercel's syntax hues as they print on white), `shell.toml`
+  and `btop.theme` (the dark ones with every gray turned over), and
+  `vscode-theme.json` (`make-vscode-theme.py --colors light/colors.toml
+  --out light/vscode-theme.json`). `preview.png` is `omarchy agent look
+  theme`'s drawing of it.
 - `tools/world-land.png`: the land for the world map and the globe, from
   Natural Earth's 1:50m land and lakes, rasterized at 10 pixels per degree.
 

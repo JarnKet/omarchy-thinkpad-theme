@@ -22,7 +22,7 @@ text for labels. Black, white and grays, and one thing in TrackPoint red.
 
 Nothing in them depends on who renders them or on what machine.
 
-Usage: tools/make-ascii-wallpaper.py [name ...|all] [--out DIR] [--width 3840 --height 2160]
+Usage: tools/make-ascii-wallpaper.py [name ...|all] [--out DIR] [--width 3840 --height 2160] [--light]
        tools/make-ascii-wallpaper.py --boot-logo [unlock.png]
 """
 
@@ -1948,12 +1948,26 @@ RENDERERS = {
 }
 
 
+def to_paper(img):
+    """Reprint a wallpaper for light/: gray light on black becomes black ink on
+    white, and the red stays the same red. Each pixel is read as a gray part
+    plus a share of TrackPoint red, then laid down as ink over paper.
+    """
+    arr = np.asarray(img.convert("RGB"), np.float32)
+    red = np.array(RED, np.float32)
+    share = np.clip((arr[..., 0] - arr[..., 1]) / (red[0] - red[1]), 0.0, 1.0)
+    gray = np.clip(arr[..., 1] - share * red[1], 0.0, 255.0)
+    ink = 255.0 - gray[..., None] - share[..., None] * (255.0 - red)
+    return Image.fromarray(np.clip(ink + 0.5, 0, 255).astype(np.uint8), "RGB")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("names", nargs="*", default=["all"], help="which to render: " + ", ".join(RENDERERS) + ", or all")
     ap.add_argument("--width", type=int, default=3840)
     ap.add_argument("--height", type=int, default=2160)
-    ap.add_argument("--out", default=os.path.join(THEME_DIR, "backgrounds"))
+    ap.add_argument("--out", default=None, help="default: backgrounds/, or light/backgrounds/ with --light")
+    ap.add_argument("--light", action="store_true", help="print them black on white, for light/ (Thinkpad Light)")
     ap.add_argument("--world", action="store_true", help="same as naming world")
     ap.add_argument("--centre", type=float, default=37.5, metavar="LON",
                     help="world: longitude in the middle of the map, rounded to an hour-column boundary "
@@ -1965,11 +1979,15 @@ def main():
 
     if args.boot_logo:
         return boot_logo(args.boot_logo)
+    if args.out is None:
+        args.out = os.path.join(THEME_DIR, "light", "backgrounds") if args.light else os.path.join(THEME_DIR, "backgrounds")
     names = ["world"] if args.world else (list(RENDERERS) if "all" in args.names else args.names)
     os.makedirs(args.out, exist_ok=True)
     for name in names:
         filename, render_ = RENDERERS[name]
         img = render_(args.width, args.height, args.centre) if name == "world" else render_(args.width, args.height)
+        if args.light:
+            img = to_paper(img)
         path = os.path.join(args.out, filename)
         img.save(path, optimize=True)
         print(f"Wrote {path} ({args.width}x{args.height}, {os.path.getsize(path) // 1024} KB)")
