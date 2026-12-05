@@ -14,18 +14,19 @@ omarchy theme install https://github.com/JarnKet/omarchy-thinkpad-theme
 
 Cycle its wallpapers with `omarchy theme bg next`.
 
-### Boot screen (optional)
+### Boot and login screens
 
-The theme includes an ASCII ThinkPad wordmark for the disk-unlock and login
-screens. Applying it needs sudo and rebuilds the initramfs:
+Omarchy 4.6 and later draw the disk-unlock and login screens themselves
+(omarchy-splash and greetd, which replaced Plymouth and SDDM). They take the
+theme's colors on every theme change, with no sudo: black and white, and the
+Omarchy logo in the ThinkPad red (`splash_accent` in `colors.toml`). Omarchy
+draws that logo in code, so the ThinkPad wordmark below no longer reaches it.
 
-```bash
-omarchy plymouth set by theme thinkpad
-```
+On Omarchy 4.5 and earlier, the wordmark could be put on the Plymouth and SDDM
+screens with `omarchy plymouth set by theme thinkpad` (sudo, rebuilds the
+initramfs; undo with `omarchy plymouth reset`).
 
 ![Boot screen preview](preview-unlock.png)
-
-Undo with `omarchy plymouth reset`.
 
 ## Palette
 
