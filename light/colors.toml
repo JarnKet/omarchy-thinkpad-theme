@@ -38,5 +38,12 @@ bright_magenta = "#c41562"
 # Omarchy 4.6+ boot splash and login screen: white, the logo in the red dot.
 splash_accent = "#E3241A"
 
+# App icons (Omarchy's icon sets): black ink to gray with a light gray mark, so
+# the dock stays monochrome. Without these Omarchy draws them blue, because the
+# accent is gray.
+icon_main = "#2e2e2e"
+icon_main_end = "#6f6f6f"
+icon_mark = "#a8a8a8"
+
 hyprland_active_border = "#E3241A"
 hyprland_inactive_border = "rgba(d4d4d4ff)"

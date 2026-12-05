@@ -23,6 +23,13 @@ red = "#E3241A"
 # Omarchy 4.6+ boot splash and login screen: the logo takes the red dot;
 # the password field stays white and turns red only on a wrong password.
 splash_accent = "#E3241A"
+
+# App icons (Omarchy's icon sets): white to gray with a dark gray mark, so the
+# dock stays monochrome. Without these Omarchy draws them blue, because the
+# accent is gray.
+icon_main = "#ededed"
+icon_main_end = "#9a9a9a"
+icon_mark = "#5c5c5c"
 yellow = "#f99902"
 orange = "#f99902"
 green = "#58c760"
